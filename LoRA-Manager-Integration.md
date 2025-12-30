@@ -1,6 +1,6 @@
 [LoRA Manager for ComfyUI](https://github.com/willmiao/ComfyUI-Lora-Manager) is a powerful tool (especially when combined with its Chrome/Firefox extension) for downloading Checkpoints, LoRAs, and "recipes" (example images with models, prompts, ...).
 
-(Support the creator --and get access to the browser extension-- on their [Patreon](https://www.patreon.com/PixelPawsAI) [see their [Github](https://github.com/willmiao/ComfyUI-Lora-Manager) for additional sponsoring opportunities)
+(Support the creator --and get access to the browser extension-- on their [Patreon](https://www.patreon.com/PixelPawsAI) or see their [Github](https://github.com/willmiao/ComfyUI-Lora-Manager) for additional sponsoring opportunities)
 
 The following are recommendations for using the tool (and saving its `settings.json` between container restarts or updates).
 
