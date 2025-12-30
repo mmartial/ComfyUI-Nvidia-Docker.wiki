@@ -1,5 +1,7 @@
 [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) is an excellent tool for accessing many different Stable Diffusion WebUIs.
 
+(Support them: check out their [Patreon](https://www.patreon.com/c/StabilityMatrix/posts))
+
 It is also a handy tool for maintaining downloaded Models and LoRAs.
 
 Because it has a [different directory structure](https://github.com/LykosAI/StabilityMatrix/blob/main/StabilityMatrix.Core/Models/Packages/ComfyUI.cs#L49) than ComfyUI, a folder mapping is needed to use its locations with ComfyUI.
