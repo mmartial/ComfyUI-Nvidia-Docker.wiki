@@ -1,6 +1,6 @@
 [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) is an excellent tool for accessing many different Stable Diffusion WebUIs.
 
-(Support them: check out their [Patreon](https://www.patreon.com/c/StabilityMatrix/posts))
+(Support them --and get access to early features-- check out their [Patreon](https://www.patreon.com/c/StabilityMatrix/posts) or [GitHub](https://github.com/LykosAI/StabilityMatrix) for additional sponsoring opportunities)
 
 It is also a handy tool for maintaining downloaded Models and LoRAs.
 
