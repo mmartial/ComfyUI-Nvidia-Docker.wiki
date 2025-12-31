@@ -16,7 +16,7 @@ Extend the `compose.yaml` file to include the following (folders will be placed 
 
 A note on using the Chrome/Firefox extension with a container-based ComfyUI:
 - [A solution (using `socat`) is posted on the project's Wiki](https://github.com/willmiao/ComfyUI-Lora-Manager/wiki/LoRA-Manager-Civitai-Extension-(Chrome-Extension)#connecting-to-a-remote-lora-manager)
-- I propose an alternative that relies on access to the ComfyUI host using `ssh`:
+- I propose an alternative that relies on access to the ComfyUI host using `ssh` (which works remotely over tailscale for example):
 ```bash
 ssh -T -o ExitOnForwardFailure=yes -g -L 8188:localhost:8188 remotehost
 # the first 8188 is the port on localhost
