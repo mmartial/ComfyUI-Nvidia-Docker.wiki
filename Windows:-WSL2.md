@@ -2,6 +2,12 @@
 
 **Note:** per https://github.com/mmartial/ComfyUI-Nvidia-Docker/issues/82, "do not mount windows os directories for basedir, store them inside the WSL environment, and mount those to the docker". More details and links in the issue.
 
+# External links
+
+- [Reddit: [Guide] How to securely run ComfyUI on Windows (Docker>WSL2) [RTX 3090, logic can be applied to other hardware]](https://www.reddit.com/r/StableDiffusion/comments/1tq46q0/guide_how_to_securely_run_comfyui_on_windows/)
+
+# Running on Windows (in WSL2)
+
 The container can be used on Windows using "Windows Subsystem for Linux 2" (WSL2). 
 For additional details on WSL, please read https://learn.microsoft.com/en-us/windows/wsl/about
 
