@@ -20,18 +20,14 @@ stability_matrix:
   base_path: /StabilityMatrix
   # You can use is_default to mark that these folders should be listed first, and used as the default dirs for eg downloads
   is_default: true
-  checkpoints: |
-    StableDiffusion
-    DiffusionModels
+  checkpoints: StableDiffusion
   diffusers: Diffusers
   clip_vision: ClipVision
-#     configs: models/configs/
+#  configs: models/configs/
   controlnet: |
     ControlNet
     T2IAdapter
-  diffusion_models: |
-    StableDiffusion
-    DiffusionModels
+  diffusion_models: DiffusionModels
 #                  models/guidance_models
 #                  models/diffusion_models
 #                  models/unet
@@ -51,9 +47,7 @@ stability_matrix:
   ultralytics: Ultralytics
   ultralytics_bbox: Ultralytics/bbox
   ultralytics_segm: Ultralytics/segm
-
-  unet:
-    DiffusionModels
+  unet: DiffusionModels
   upscale_models: |
     ESRGAN
     RealESRGAN
